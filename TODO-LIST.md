@@ -1,3 +1,3 @@
 # Easy
 
-. Menu
+*Menu
