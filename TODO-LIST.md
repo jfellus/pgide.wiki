@@ -6,4 +6,9 @@
 
 # Longer
 
-* Test sync/async
+ * Test sync/async
+
+# Long term
+
+ * Plot SHMOut (directly in the IDE)
+ * IHM SHMIn (directly in the IDE) 
